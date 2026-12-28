@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- IDecisionClient (MEAI001) and the OpenAI decisions adapter (OPENAI001) are experimental. -->
+    <NoWarn>$(NoWarn);MEAI001;OPENAI001</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Shared/Shared.csproj" />
+    <!-- Only this variant needs the 11.1.0 decision APIs; the other demos keep the central versions. -->
+    <PackageReference Include="Microsoft.Extensions.AI" VersionOverride="11.1.0" />
+    <PackageReference Include="Microsoft.Extensions.AI.OpenAI" VersionOverride="11.1.0" />
+    <PackageReference Include="ElBruno.AI.Decisions.Foundry" VersionOverride="0.12.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="tickets.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

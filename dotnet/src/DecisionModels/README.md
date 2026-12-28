@@ -4,6 +4,9 @@ Decision models answer bounded questions with labels, distributions or scores in
 of prose. Application code decides what those judgments permit. This original extension
 connects Routing, Prioritization, Guardrails and Evaluation; it is not another book chapter.
 
+The [TypedClient variant](../DecisionModels.TypedClient/README.md) asks the same questions through the
+experimental `IDecisionClient` of Microsoft.Extensions.AI and compares thresholds per model.
+
 ```mermaid
 flowchart LR
     Request --> Decisions["Decision model: team, severity, refund"]

@@ -1,0 +1,162 @@
+[
+  {
+    "text": "I was charged twice this month. Please return the extra payment.",
+    "team": "Billing"
+  },
+  {
+    "text": "My invoice shows 12 seats, but we only have 9.",
+    "team": "Billing"
+  },
+  {
+    "text": "Can I pay by bank transfer instead of credit card?",
+    "team": "Billing"
+  },
+  {
+    "text": "You charged me after I cancelled the subscription.",
+    "team": "Billing"
+  },
+  {
+    "text": "The VAT number on our last invoice is wrong.",
+    "team": "Billing"
+  },
+  {
+    "text": "I would like my money back for the annual plan.",
+    "team": "Billing"
+  },
+  {
+    "text": "Why did the price go up by 20 percent on this bill?",
+    "team": "Billing"
+  },
+  {
+    "text": "The payment page says my card was declined, but my bank shows the charge.",
+    "team": "Billing"
+  },
+  {
+    "text": "We need a credit note for invoice 4711.",
+    "team": "Billing"
+  },
+  {
+    "text": "The discount code was accepted, but the invoice shows the full price.",
+    "team": "Billing"
+  },
+  {
+    "text": "The API returns 500 on every call since this morning.",
+    "team": "Technical"
+  },
+  {
+    "text": "The export to Excel creates an empty file.",
+    "team": "Technical"
+  },
+  {
+    "text": "The dashboard stays blank after the last update.",
+    "team": "Technical"
+  },
+  {
+    "text": "Our webhook stopped receiving events yesterday.",
+    "team": "Technical"
+  },
+  {
+    "text": "Search results ignore the date filter.",
+    "team": "Technical"
+  },
+  {
+    "text": "The mobile app crashes when I open a report.",
+    "team": "Technical"
+  },
+  {
+    "text": "Uploading a PDF larger than 10 MB fails with a timeout.",
+    "team": "Technical"
+  },
+  {
+    "text": "The invoice list takes two minutes to load.",
+    "team": "Technical"
+  },
+  {
+    "text": "The integration with our CRM creates every contact twice.",
+    "team": "Technical"
+  },
+  {
+    "text": "Notifications arrive several hours late.",
+    "team": "Technical"
+  },
+  {
+    "text": "I cannot sign in after resetting my password.",
+    "team": "Account"
+  },
+  {
+    "text": "The code for two-factor authentication never arrives.",
+    "team": "Account"
+  },
+  {
+    "text": "My account is locked after three attempts.",
+    "team": "Account"
+  },
+  {
+    "text": "I lost my phone and cannot confirm the sign-in.",
+    "team": "Account"
+  },
+  {
+    "text": "Please change the email address I use to sign in.",
+    "team": "Account"
+  },
+  {
+    "text": "A colleague left the company. How do I remove their access?",
+    "team": "Account"
+  },
+  {
+    "text": "The password reset link says it has expired.",
+    "team": "Account"
+  },
+  {
+    "text": "I was signed out and now my user name is unknown.",
+    "team": "Account"
+  },
+  {
+    "text": "I need admin rights for our workspace.",
+    "team": "Account"
+  },
+  {
+    "text": "I cannot sign in to download my invoice.",
+    "team": "Account"
+  },
+  {
+    "text": "It does not work.",
+    "team": "Unclear"
+  },
+  {
+    "text": "Please call me back.",
+    "team": "Unclear"
+  },
+  {
+    "text": "I was charged twice, and now I cannot sign in.",
+    "team": "Unclear"
+  },
+  {
+    "text": "Do you have open positions for developers?",
+    "team": "Unclear"
+  },
+  {
+    "text": "Same problem as last time.",
+    "team": "Unclear"
+  },
+  {
+    "text": "The app crashes and my invoice is wrong. Both are urgent.",
+    "team": "Unclear"
+  },
+  {
+    "text": "Thanks, great product!",
+    "team": "Unclear"
+  },
+  {
+    "text": "Can someone help me?",
+    "team": "Unclear"
+  },
+  {
+    "text": "I have a question about my contract and my password.",
+    "team": "Unclear"
+  },
+  {
+    "text": "Is your office open on Friday?",
+    "team": "Unclear"
+  }
+]
